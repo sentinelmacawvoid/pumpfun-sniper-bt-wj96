@@ -1,4 +1,4 @@
-# 
+# elite MEV arbitrage bot plugins is the best MEV arbitrage bot plugins with trailing-stop and back-running. Safe, reliable, and optimized for MEV, sniper, and arbitrage strategies.
 
 
 
